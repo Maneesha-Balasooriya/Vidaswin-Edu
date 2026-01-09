@@ -1,0 +1,314 @@
+/* MAIN BODY */
+:root{
+  --primary-dark: #10275a;
+  --accent: rgba(100, 255, 218, 0.3) ;
+  --bg1: linear-gradient(135deg, #0d1b3d, #1c3c80);
+  --bg2: linear-gradient(135deg, #0c204a, #12316e);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg1);
+  color: white;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Dark mode */
+.dark-mode {
+  background: linear-gradient(135deg, #111, #002255);
+  color: #eee;
+}
+
+/* HEADER */
+header {
+  background: var(--primary-dark);
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* NAVBAR */
+.main-nav {
+  text-align: center;
+  padding: 15px;
+}
+
+.main-nav a {
+  margin: 0 15px;
+  color: #9cc3ff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.main-nav a.active {
+  color: white;
+  text-shadow: 0 0 8px #9cc3ff;
+}
+
+/* Admin button */
+.admin-login-btn {
+  margin-left: 10px;
+  background: var(--accent);
+  padding: 8px 15px;
+  border-radius: 8px;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 120px 30px;
+}
+
+.hero-box {
+  background: rgba(255,255,255,0.12);
+  padding: 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(4px);
+  animation: fadeIn 2s ease;
+}
+
+.hero h1 { font-size: 48px; }
+.hero p  { font-size: 20px; }
+
+.btn {
+  display: inline-block;
+  background: #1c3c80;
+  padding: 12px 25px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+/* toggle button */
+.toggle-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: #1c3c80;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  z-index: 1200;
+}
+
+/* TEACHER SECTION */
+/* Assume this is the main section containing everything */
+.teachers-section {
+    display: flex; /* Enables flex container */
+    align-items: center; /* Vertically centers the text block and the list of cards */
+    padding: 60px 40px; /* Add internal spacing for breathing room */
+    background-color: white; /* Your current background color */
+    color: white; /* Ensure text is visible */
+}
+
+.teacher-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 100px 100px;
+}
+
+.teacher-text {
+  flex: 1;
+}
+
+.teacher-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.teach-span {
+  color: #4dabff;
+}
+teach-span { color: var(--accent); font-style: italic; }
+
+.teacher-btn {
+  margin-top: 30px;
+  display: inline-block;
+  padding: 12px 20px;
+  background: var(--accent);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+
+/* cards used in teachers/gallery pages */
+.container { 
+    display:flex; 
+    flex-wrap:wrap; 
+    justify-content:center; 
+    gap:30px; 
+    padding:50px 20px; 
+}
+.card {
+  background: rgba(255,255,255,0.08); 
+  backdrop-filter: blur(6px); 
+  border-radius:15px; 
+  width:250px;
+  text-align:center; 
+  padding:20px; 
+  transition: transform .3s, box-shadow .3s;
+}
+.card img { 
+    width:100%; 
+    height:180px; 
+    object-fit:cover; 
+    border-radius:10px; 
+    margin-bottom:15px; 
+}
+
+.card:hover { 
+    transform: translateY(-8px); 
+    box-shadow: 0 12px 24px rgba(0,0,0,0.45); 
+}
+
+/* content boxes */
+.content-boxes { 
+    max-width:1100px; 
+    margin:40px auto; 
+    display:grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); 
+    gap:25px; 
+    padding:20px; 
+}
+
+.box { 
+    background: rgba(255,255,255,0.08); 
+    border-radius:12px; 
+    padding:25px; 
+    backdrop-filter: blur(4px); 
+    color:#fff; 
+    border-left:5px solid var(--accent); 
+}
+
+
+
+
+
+
+
+
+
+
+
+/* FOOTER */
+.footer {
+  background: #021a40;
+  color: #fff;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 0 50px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #4dabff;
+}
+
+.footer-section p i {
+  margin-right: 10px;
+  color: #4dabff;
+}
+
+.footer p, .footer li {
+  font-size: 15px;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li a {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.85;
+  display: inline-block;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.footer ul li a i {
+  margin-right: 8px;
+  color: #4dabff;
+}
+
+.footer ul li a:hover {
+  opacity: 1;
+  color: #4dabff;
+  transform: translateX(5px);
+}
+
+/* SOCIAL ICONS */
+.social-icons a {
+  font-size: 22px;
+  margin-right: 12px;
+  color: #4dabff;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-size: 14px;
+  background: #01132e;
+  letter-spacing: 0.5px;
+}
+
+
+
+
+
+
+
+
+
+/* form */
+.admin-form { 
+    display:flex; 
+    flex-direction:column; 
+    gap:10px; 
+    max-width:360px; 
+}
+.admin-form input { padding:8px 10px; border-radius:6px; border:1px solid rgba(255,255,255,0.15); }
+
+/* animations simple */
+@keyframes fadeIn { from {opacity:0} to {opacity:1} }
